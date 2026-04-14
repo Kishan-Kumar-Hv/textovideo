@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | AI Text-to-Video Generation</title>
+    <meta name="description" content="Generate stunning 4K cinematic videos directly from text prompts in seconds with advanced AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Lumina<span class="text-gradient">AI</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#showcase">Showcase</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#login" class="btn btn-secondary">Login</a>
+                <a href="#signup" class="btn btn-primary">Start Generating Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-blur"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">Next-Gen Sora Alternative Engine v3.0</div>
+                <h1 class="hero-title">Words In. <br><span class="text-gradient">Cinematic Video</span> Out.</h1>
+                <p class="hero-subtitle">Type your vision, and our breakthrough diffusion model will generate photorealistic, cinematic video in 4K resolution within seconds. No filming required.</p>
+                
+                <div class="prompt-box">
+                    <div class="prompt-input">
+                        <span class="sparkle-icon">✨</span>
+                        <p class="typing-text">A cyberpunk city in the rain, neon lights reflecting on the wet pavement, cinematic lighting, 8k resolution...</p>
+                    </div>
+                    <button class="btn btn-primary btn-generate">Generate Video</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="live-counter-box">
+                        <div class="pulse-dot"></div>
+                        <span class="counter-label">Videos Generated Today:</span>
+                        <span class="counter-number" id="live-counter">243,901</span>
+                    </div>
+                    <div class="trust-avatars">
+                        <!-- Simulated avatars using colored circles -->
+                        <div class="avatar" style="background:#3b82f6"></div>
+                        <div class="avatar" style="background:#8b5cf6; margin-left:-10px;"></div>
+                        <div class="avatar" style="background:#ef4444; margin-left:-10px;"></div>
+                        <span class="trust-text">Over 50k Creators</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="video-mockup">
+                    <div class="video-container">
+                        <!-- Simulated Video Placeholder -->
+                        <div class="video-placeholder cyberpunk-bg">
+                            <div class="play-button-overlay">▶</div>
+                            <div class="video-progressBar">
+                                <div class="progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-1">4K Resolution</div>
+                    <div class="floating-badge badge-2">60 FPS</div>
+                </div>
+                <div class="glow-orb primary-orb"></div>
+                <div class="glow-orb secondary-orb"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Before and After Chart -->
+    <section class="section comparison-section" id="comparison">
+        <div class="section-header">
+            <h2 class="section-title">The End of <span class="text-gradient">Expensive Production</span></h2>
+            <p class="section-subtitle">Comparing traditional commercial video creation vs Lumina AI.</p>
+        </div>
+        
+        <div class="comparison-container">
+            <div class="comparison-card traditional">
+                <div class="card-header">
+                    <div class="cross-icon">✗</div>
+                    <h3>Traditional Production</h3>
+                </div>
+                <div class="card-body">
+                    <div class="metric-row">
+                        <span>Time Cost</span>
+                        <div class="bar-bg"><div class="bar-fill bad" style="width: 90%;">~3 Weeks</div></div>
+                    </div>
+                    <div class="metric-row">
+                        <span>Budget</span>
+                        <div class="bar-bg"><div class="bar-fill bad" style="width: 85%;">~$5,000+</div></div>
+                    </div>
+                    <div class="metric-row">
+                        <span>Iterations</span>
+                        <div class="bar-bg"><div class="bar-fill bad" style="width: 30%;">Slow</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="vs-badge">VS</div>
+            
+            <div class="comparison-card lumina">
+                <div class="card-header">
+                    <div class="check-icon">✨</div>
+                    <h3>Lumina Platform</h3>
+                </div>
+                <div class="card-body">
+                    <div class="metric-row">
+                        <span>Time Cost</span>
+                        <div class="bar-bg"><div class="bar-fill good" style="width: 15%;">~60 Seconds</div></div>
+                    </div>
+                    <div class="metric-row">
+                        <span>Budget</span>
+                        <div class="bar-bg"><div class="bar-fill good" style="width: 5%;">$0.10 / sec</div></div>
+                    </div>
+                    <div class="metric-row">
+                        <span>Iterations</span>
+                        <div class="bar-bg"><div class="bar-fill good" style="width: 95%;">Instant</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Showcase -->
+    <section class="section showcase-section" id="showcase">
+        <div class="section-header">
+            <h2 class="section-title">Limitless <span class="text-gradient">Possibilities</span></h2>
+            <p class="section-subtitle">Explore what our community is creating across every imaginable style.</p>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item reveal-up style-anime">
+                <div class="gallery-overlay">
+                    <p>"A highly detailed anime illustration of a samurai standing under cherry blossoms, highly dynamic, 4k"</p>
+                </div>
+                <div class="style-tag">Anime</div>
+            </div>
+            <div class="gallery-item reveal-up style-realistic" style="transition-delay: 100ms;">
+                <div class="gallery-overlay">
+                    <p>"Macro shot of a human eye dilating, looking into the cosmos, extreme detail, photorealistic"</p>
+                </div>
+                <div class="style-tag">Realistic</div>
+            </div>
+            <div class="gallery-item reveal-up style-3d" style="transition-delay: 200ms;">
+                <div class="gallery-overlay">
+                    <p>"A cute fluffy monster playing with a glowing ball in a mystical forest, Pixar style 3D render"</p>
+                </div>
+                <div class="style-tag">3D Animation</div>
+            </div>
+            <div class="gallery-item reveal-up style-artistic" style="transition-delay: 300ms;">
+                <div class="gallery-overlay">
+                    <p>"An oil painting coming to life, swirling brush strokes forming a ship in a storm"</p>
+                </div>
+                <div class="style-tag">Oil Painting</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section workflow-section" id="how-it-works">
+        <div class="section-header">
+            <h2 class="section-title">From Concept to <span class="text-gradient">Screen</span></h2>
+        </div>
+        
+        <div class="steps-container">
+            <div class="step-card reveal-up">
+                <div class="step-number">1</div>
+                <div class="step-icon">📝</div>
+                <h3>Write Prompt</h3>
+                <p>Describe your scene, camera movements, lighting, and style in plain English.</p>
+            </div>
+            <div class="step-arrow reveal-up">→</div>
+            <div class="step-card reveal-up" style="transition-delay: 100ms;">
+                <div class="step-number">2</div>
+                <div class="step-icon">⚙️</div>
+                <h3>Render Engine</h3>
+                <p>Our V3 Diffusion Model creates frame consistency and realistic physics.</p>
+            </div>
+            <div class="step-arrow reveal-up" style="transition-delay: 100ms;">→</div>
+            <div class="step-card reveal-up" style="transition-delay: 200ms;">
+                <div class="step-number">3</div>
+                <div class="step-icon">🎬</div>
+                <h3>Export & Share</h3>
+                <p>Download directly as MP4 in up to 4K resolution at 60 Frames Per Second.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features">
+        <div class="section-header">
+            <h2 class="section-title">The Ultimate <span class="text-gradient">Studio</span></h2>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card reveal-up">
+                <div class="feat-icon" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">🎥</div>
+                <h3>Flawless Physics</h3>
+                <p>Our AI understands real-world physics, fluid dynamics, and gravity, resulting in ultra-realistic video generations without hallucinated artifacts.</p>
+            </div>
+            <div class="feature-card reveal-up" style="transition-delay: 100ms;">
+                <div class="feat-icon" style="background: linear-gradient(135deg, #4c1d95, #8b5cf6)">🎙️</div>
+                <h3>AI Lip Syncing</h3>
+                <p>Provide an audio file, and our models will automatically animate the character's face perfectly matched to the spoken dialogue in real-time.</p>
+            </div>
+            <div class="feature-card reveal-up" style="transition-delay: 200ms;">
+                <div class="feat-icon" style="background: linear-gradient(135deg, #064e3b, #10b981)">🔄</div>
+                <h3>Video-to-Video</h3>
+                <p>Upload a rough phone video and our AI will restyle it entirely—turn yourself into an anime character, a robot, or change your background instantly.</p>
+            </div>
+            <div class="feature-card reveal-up" style="transition-delay: 300ms;">
+                <div class="feat-icon" style="background: linear-gradient(135deg, #7c2d12, #f59e0b)">🎞️</div>
+                <h3>Camera Controls</h3>
+                <p>Specifically define camera movements in your prompt. Ask for a "slow cinematic pan", "drone fly-through", or "FPV racing shot" effortlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="signup">
+        <div class="cta-card glass-card reveal-up">
+            <h2>Ready to direct your first AI film?</h2>
+            <p>Join thousands of creators producing viral content with Lumina AI today.</p>
+            <div class="cta-actions">
+                <button class="btn btn-primary btn-large">Start Creating Free</button>
+                <div class="cta-trust">Includes 50 free credits • No credit card required</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"></div>
+                    <span>Lumina<span class="text-gradient">AI</span></span>
+                </div>
+                <p>The world's most advanced text-to-video generation diffusion model platform.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Product</h4>
+                    <a href="#">Showcase</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">API Documentation</a>
+                </div>
+                <div class="link-group">
+                    <h4>Resources</h4>
+                    <a href="#">Prompt Guide</a>
+                    <a href="#">Video Tutorials</a>
+                    <a href="#">Community Discord</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Terms & Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
